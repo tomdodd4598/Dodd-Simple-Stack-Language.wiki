@@ -1,1 +1,0 @@
-Scripts ran by DSSL can include single-line and multi-line comments: either any text after and on the same line as a `#`, or any text between a `/*` and a `*/`. They will be treated as token separators by the interpreter.
